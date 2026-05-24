@@ -1,0 +1,12 @@
+# Install kaggle tool
+pip install kaggle
+
+# Add your kaggle API key
+mkdir -p ~/.kaggle
+# paste your kaggle.json file content here
+echo '{"username":"YOUR_USERNAME","key":"YOUR_API_KEY"}' > ~/.kaggle/kaggle.json
+chmod 600 ~/.kaggle/kaggle.json
+
+# Download RAVDESS directly
+kaggle datasets download -d uwrfkaggler/ravdess-emotional-speech-audio
+unzip ravdess-emotional-speech-audio.zip -d RAVDESS
