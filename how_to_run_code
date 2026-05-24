@@ -1,0 +1,11 @@
+#run pip command on the terminal
+pip install librosa tensorflow scikit-learn numpy
+
+#download dataset
+dataset_download file
+
+#run emotion_recognition.py
+The model will analyze emotions, classify them train on ffnn model(because the RAVDESS dataset is too small CNN cannot work for small dataset we need to use 1simple mod1el only) then 
+Run: python emotion_recognition.py
+
+thanks!
